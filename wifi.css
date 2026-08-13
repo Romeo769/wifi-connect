@@ -1,0 +1,94 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body {
+    text-align: center;
+    background-color: bisque;
+}
+
+.tbl {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.networking {
+    padding: 20px;
+    margin: 20px;
+    width: 20%;
+    background-color: rgb(88, 88, 236);
+    border-radius: 5px;
+    font-size: 20px;
+    color: aliceblue;
+    border-color: none;
+    border-width: 0px;
+}
+ :active .networking {
+    cursor: pointer;
+    color: rgb(5, 5, 113);
+}
+ :hover .networking {
+    cursor: pointer;
+    color: rgb(5, 5, 113);
+}
+
+
+.btn button {
+    width: 20%;
+    padding: 10px 20px;
+    display: inline-flex;
+    gap: 10px;
+    
+}
+
+input {
+    width: 20%;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: larger;
+    border-color: none;
+    border-width: 0px;
+    
+}
+.tbl table {
+    border: 1px solid rgb(42, 41, 41);
+    border-collapse: collapse;
+    gap: 10px;
+}
+
+.tbl th, .tbl td {
+  border: 1px solid #3c3e3f;   
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.take {
+    margin-top: 20px;
+}
+.head {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.btn {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 36%;
+    gap: 20px;
+    
+}
+.single {
+   margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.tag {
+    margin-top: 10px;
+}
+
+.footer {
+    margin-top: 10px;
+}
+
+
